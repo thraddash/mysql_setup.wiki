@@ -22,6 +22,4 @@ Optional step: rm ~/.my.cnf
 [root@localhost ~]# mysql --version
 mysql  Ver 14.14 Distrib 5.7.19, for Linux (x86_64) using  EditLine wrapper
 
-## stop mysql version 14.14 distrib 5.7.17 ##
-[root@localhost ~]# service mysql stop
-[root@localhost ~]# systemctl set-environment MYSQLD_OPTS="--skip-grant-tables"
+[root@localhost ~]# grep 'A temporary password' /var/log/mysqld.log |tail -1
